@@ -1,0 +1,14 @@
+body{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url('logo.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.imgs:hover {
+    transform: scale(1.5);
+    transition: all 1s;
+  }
